@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Conversational AI",
+  "description": "Engage in real-time voice conversations with an intelligent AI assistant powered by Gemini. Ask questions, get up-to-date information from the web, and experience a natural, spoken dialogue.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
